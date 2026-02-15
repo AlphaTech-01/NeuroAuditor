@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+networkx
+python-dotenv
+pydantic
+openai

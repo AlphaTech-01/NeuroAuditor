@@ -1,0 +1,12 @@
+{
+    "name": "user/php_analyzer",
+    "authors": [
+        {
+            "name": "Ajay",
+            "email": "ajay.22320094@viit.ac.in"
+        }
+    ],
+    "require": {
+        "nikic/php-parser": "^5.7"
+    }
+}
